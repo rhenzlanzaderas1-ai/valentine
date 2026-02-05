@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Julie Anne 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- PLACE YOUR MUSIC FILE AS 'bgm.mp3' IN THIS FOLDER -->
+</head>
+
+<body>
+    <div class="heart-bg" id="heart-bg"></div>
+
+    <!-- Music Toggle Button -->
+    <button id="music-control" class="music-btn rolling">♫</button>
+
+    <!-- Section 1: Happiness -->
+    <div class="container" id="section-1">
+        <h1>My Dearest Julie Anne 💖</h1>
+        <p>Every moment with you is filled with joy. Your smile lights up my world and your laugh is my favorite melody.
+            You make me happier than I ever thought possible.</p>
+        <p>I cherish every second we spend together.</p>
+        <button class="btn-next" onclick="nextSection(1)"></button>
+    </div>
+
+    <!-- Section 2: Special -->
+    <div class="container hidden" id="section-2">
+        <h1>You Are So Special 🎀</h1>
+        <p>You have the kindest heart and the most beautiful soul. There is no one else like you in this entire world.
+        </p>
+        <p>You mean everything to me, and I am so lucky to have you in my life.</p>
+        <button class="btn-next" onclick="nextSection(2)"></button>
+    </div>
+
+    <!-- Section 3: The Ask -->
+    <div class="container hidden" id="section-3">
+        <h1>Will you be my Valentine? 🌹</h1>
+        <p>and take your hand?</p>
+
+        <div class="buttons">
+            <button class="btn-yes" id="yesBtn">YES! 💖</button>
+            <button class="btn-no" id="noBtn">No 😢</button>
+        </div>
+    </div>
+
+    <!-- Section 4: Success / Interactive Envelope (Hidden by default) -->
+    <div class="container hidden" id="section-success">
+
+        <!-- The Envelope -->
+        <div class="envelope-container" onclick="openEnvelope()">
+            <div class="envelope">
+                <div class="envelope-lid"></div>
+                <div class="envelope-pocket"></div>
+                <div class="letter-preview"></div>
+            </div>
+            <!-- Click hint removed per request -->
+        </div>
+
+
+
+    </div>
+
+    <!-- The Letter Modal (Moved to Root for Layout Fix) -->
+    <div id="letter-modal" class="letter-modal hidden">
+        <div class="letter-card">
+            <div class="header-group">
+                <h1 class="invite-title">My Forever Valentine</h1>
+                <h2 class="invite-subtitle">TO: MY DEAREST JULIE ANNE</h2>
+            </div>
+            <div class="invitation-frame">
+                <img src="us.jpg" alt="Us" class="invitation-photo">
+            </div>
+            <div class="letter-body">
+                <p>"I am looking forward to spending time with you! I am so excited that I can hardly wait, and I am
+                    truly so happy."</p>
+                <p class="signature">Love, Your Dearest Suitor, Rhenz 🌹</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bg-music" loop autoplay>
+        <source src="bgm.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Transition Overlay (Dynamic) -->
+    <div id="transition-overlay" class="transition-overlay"></div>
+
+    <!-- Canvas Confetti CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
